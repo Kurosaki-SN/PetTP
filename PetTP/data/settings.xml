@@ -1,0 +1,49 @@
+<?xml version="1.1" ?>
+<settings>
+    <global>
+        <autocolor>true</autocolor>
+        <bg>
+            <alpha>0</alpha>
+            <blue>0</blue>
+            <green>0</green>
+            <red>0</red>
+            <visible>false</visible>
+        </bg>
+        <flags>
+            <bold>true</bold>
+            <bottom>false</bottom>
+            <draggable>true</draggable>
+            <italic>false</italic>
+            <right>false</right>
+        </flags>
+        <padding>0</padding>
+        <pos>
+            <x>750</x>
+            <y>775</y>
+        </pos>
+        <text>
+            <alpha>255</alpha>
+            <blue>255</blue>
+            <font>Consolas</font>
+            <fonts>
+
+            </fonts>
+            <green>248</green>
+            <red>245</red>
+            <size>12</size>
+            <stroke>
+                <alpha>220</alpha>
+                <blue>36</blue>
+                <green>20</green>
+                <red>6</red>
+                <width>2</width>
+            </stroke>
+        </text>
+    </global>
+    <kurosaki>
+        <pos>
+            <x>926.00549316406</x>
+            <y>872.33056640625</y>
+        </pos>
+    </kurosaki>
+</settings>
